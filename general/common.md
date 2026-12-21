@@ -101,7 +101,7 @@ Below is a list of Cultures currently supported on the Toluna platform (bearing 
 | Japan                          | Japanese            | JA-JP   |
 | Jordan                         | Arabic              | AR-JO   |
 | Jordan                         | English             | EN-JO   |
-| Kazakstan                      | Kazakh              | EN-KZ   |
+| Kazakstan                      | English             | EN-KZ   |
 | Kazakstan                      | Kazakh              | KZ-KZ   |
 | Kazakstan                      | Russian             | RU-KZ   |
 | Kenya                          | English             | EN-KE   |
