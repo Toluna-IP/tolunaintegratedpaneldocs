@@ -39,6 +39,7 @@ Below is a list of Cultures currently supported on the Toluna platform (bearing 
 | Belgium                        | French              | FR-BE   |
 | Belgium                        | Dutch               | NL-BE   |
 | Benin                          | English             | EN-BJ   |
+| Benin                          | French              | FR-BJ   |
 | Bolivia                        | English             | EN-BO   |
 | Bolivia                        | Spanish             | ES-BO   |
 | Bosnia and Herzegovina         | Bosnian             | BS-BA   |
@@ -47,6 +48,7 @@ Below is a list of Cultures currently supported on the Toluna platform (bearing 
 | Brazil                         | Portuguese          | PT-BR   |
 | Bulgaria                       | Bulgarian           | BG-BG   |
 | Burkina Faso                   | English             | EN-BF   |
+| Burkina Faso                   | French              | FR-BF   |
 | Canada                         | English             | EN-CA   |
 | Canada                         | French              | FR-CA   |
 | Cambodia                       | English             | EN-KH   |
@@ -117,6 +119,7 @@ Below is a list of Cultures currently supported on the Toluna platform (bearing 
 | Malaysia                       | English             | EN-MY   |
 | Malaysia                       | Malay               | MS-MY   |
 | Mali                           | English             | EN-ML   |
+| Mali                           | French              | FR-ML   |
 | Malta                          | English             | EN-MT   |
 | Mexico                         | Spanish             | ES-MX   |
 | Moldova                        | English             | EN-MD   |
@@ -146,6 +149,7 @@ Below is a list of Cultures currently supported on the Toluna platform (bearing 
 | Romania                        | Romanian            | RO-RO   |
 | Russian Federation             | Russian             | RU-RU   |
 | Rwanda                         | English             | EN-RW   |
+| Rwanda                         | French              | FR-RW   |
 | Rwanda                         | Kinyarwanda         | RW-RW   |
 | Saudi Arabia                   | Arabic              | AR-SA   |
 | Saudi Arabia                   | English             | EN-SA   |
@@ -172,6 +176,7 @@ Below is a list of Cultures currently supported on the Toluna platform (bearing 
 | Thailand                       | English             | EN-TH   |
 | Thailand                       | Thai                | TH-TH   |
 | Togo                           | English             | EN-TG   |
+| Togo                           | French              | FR-TG   |
 | Tunisia                        | French              | FR-TN   |
 | Turkey                         | Turkish             | TR-TR   |
 | Uganda                         | English             | EN-UG   |
